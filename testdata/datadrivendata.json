@@ -1,0 +1,8 @@
+[
+  {"user_name_locator": [{"test1": {"username": "mahesh.k@lotusinsights.in", "password": "Mahesh@123"}, "test2": {"username": "devuser@lotusinsights.in", "password": "Dev@123"}}]},
+  {"user_name_locator1": [{"test3": {"username": "mahesh.k@lotusinsights.in", "password": "Mahesh@123"}}]},
+  {"ledger_name": [{"test1": {"ledgername": "dinesh@# 09{}|/"}, "test2": {"ledgername": "mahesh@# 09{}|/"}, "test3": {"ledgername": "suresh@# 09{}|/"}}]},
+  {"ledger_name_with_100": [{"test1": {"ledgernamewith100": "dinesh@# 09{}|/"}}]},
+  {"registration_type_drop_down" : [{"frd_list": ["Unknown", "Regular", "Composition", "Unregistered/Consumer", "Government entity/ TDS", "Regular - SEZ", "Regular - Deemed Exporter","Regular - Exports (EOU)",
+    "Regular - E-Commerce Operator", "Input Service Distributor", "Embassy/UN Body", "Non-Resident Taxpayer"]}]}
+]

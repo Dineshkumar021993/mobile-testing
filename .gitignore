@@ -1,0 +1,21 @@
+# Ignore Python virtual environments
+myenv/
+venv/
+.env/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore Gatling output dumps
+*.hprof
+
+# Ignore executable files
+*.exe
+
+# Ignore logs
+*.log
+
+# Ignore temporary system files
+.DS_Store
+Thumbs.db
